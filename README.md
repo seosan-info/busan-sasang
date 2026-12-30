@@ -1,8 +1,8 @@
 # 부산 사상구 생활정보 (busan-sasang)
 
 부산광역시 사상구 생활정보 사이트 — 로컬 구축본 (2026-12-13).
-배포 예정 주소: https://seosan-info.github.io/busan-sasang/
-상단 복귀(허브) 링크: https://seosan-info.github.io/busan/?me=1 (부산 통합 생활정보)
+배포 예정 주소: https://today-local.com/busan-sasang/
+상단 복귀(허브) 링크: https://today-local.com/busan/?me=1 (부산 통합 생활정보)
 
 ## 수록 범위
 - 병의원·약국 309곳(영업시간 확인 293곳) — 전체 장소 705곳(마트·편의 276 · 운동·체육 91 · 놀이터·키즈 29)
